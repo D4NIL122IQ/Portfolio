@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danil GDJ Portfolio</title>
+
+  <!-- <meta name="description" content="Portfolio de Dan, étudiant en L3 Informatique à l'Université Paris Cité, passionné par l'Intelligence Artificielle. Systèmes multi-agents LLM, NLP, FastAPI, React." />
+  <meta name="author" content="Dan" />
+  <meta name="theme-color" content="#0a0b0d" /> -->
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dan — Developer & AI Engineer" />
+  <meta property="og:description" content="Étudiant L3 Informatique passionné par l'IA. Multi-agents LLM, NLP, FastAPI, React." />
+  <meta property="og:locale" content="fr_FR" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ─── ICON DEFS (factorisation SVG) ─────────── -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ─── LOADER ─────────────────────────────────── -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+    <span class="loader-text">INITIALISATION</span>
+  </div>
+
+  <!-- ─── NAV ────────────────────────────────────── -->
+  <nav>
+    <a class="nav-logo" href="#hero" aria-label="Accueil">D<span>anil</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Basculer le thème">
+        <span class="theme-icon" id="themeIcon" aria-hidden="true">🌙</span>
+      </button>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" id="mobileNav" aria-label="Menu mobile">
+    <a href="#about">À propos</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projets</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+
+    <!-- ─── HERO ─────────────────────────────────── -->
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-badge" data-fade="down">Disponible pour des opportunités</div>
+        <h1 id="hero-title" class="hero-title" data-fade="up">
+          Danil <br>
+          <span class="accent">GUIDJOU</span> 
+          <!-- &amp;<br>
+          <span class="outline">AI</span> -->
+        </h1>
+        <p class="hero-sub" data-fade="up">
+          Étudiant en <strong>L3 Informatique</strong> à l'Université Paris Cité, passionné par l'<strong>Intelligence Artificielle</strong>. Je construis des systèmes multi-agents, des outils NLP et des expériences web modernes.
+        </p>
+        <div class="hero-actions" data-fade="up">
+          <a class="btn-primary" href="#projects">Voir mes projets</a>
+          <a class="btn-ghost" href="https://github.com/D4NIL122IQ" target="_blank" rel="noopener noreferrer">GitHub →</a>
+        </div>
+        <div class="hero-stats" data-fade="up">
+          <div class="stat-item">
+            <div class="stat-num">4</div>
+            <div class="stat-label">Projets réels</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">10+</div>
+            <div class="stat-label">Technologies</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">L3</div>
+            <div class="stat-label">Informatique</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">IA</div>
+            <div class="stat-label">Spécialité</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── ABOUT ────────────────────────────────── -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="section-header" data-fade="up">
+        <span class="section-num">01</span>
+        <h2 id="about-title" class="section-title">À Propos</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text" data-fade="left">
+          <p>
+            Je suis <strong>Dan</strong>, développeur pluridisciplinaire obsédé par l'<strong>Intelligence Artificielle</strong>. En L3 Informatique &amp; Applications à l'Université Paris Cité, je prépare un Master IA pour aller encore plus loin.
+          </p>
+          <p>
+            Mon terrain de jeu : l'<strong>orchestration multi-agents LLM</strong>, les architectures backend asynchrones et les interfaces frontend modernes. J'aime construire des outils à impact réel — pas juste des démos.
+          </p>
+          <p>
+            En dehors du code, je crois en la discipline et la progression régulière. Quelques kilos de fonte en plus, quelques commits en plus — même logique. 🏋️
+          </p>
+        </div>
+        <div class="about-card" data-fade="right">
+          <h3>⚡ Info rapide</h3>
+          <ul class="info-list">
+            <li class="info-item">
+              <span class="info-label">Formation</span>
+              <span class="info-value">L3 Informatique · Paris Cité</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Objectif</span>
+              <span class="info-value">Master Intelligence Artificielle</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Localisation</span>
+              <span class="info-value">🇫🇷 Paris, France</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Focus</span>
+              <span class="info-value">LLM · Multi-agents · FastAPI</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">GitHub</span>
+              <span class="info-value">D4NIL122IQ</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Langues</span>
+              <span class="info-value">Français · Arabe · Anglais</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SKILLS — TINDER STACK ────────────────── -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="section-header" data-fade="up">
+        <span class="section-num">02</span>
+        <h2 id="skills-title" class="section-title">Stack Technique</h2>
+        <div class="section-line"></div>
+      </div>
+      <p class="marquee-hint">Auto-swipe · Glisse une carte pour reprendre la main</p>
+
+      <div class="skills-quad" data-fade="up" id="skillsQuad"></div>
+    </section>
+
+    <!-- ─── PROJECTS ─────────────────────────────── -->
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="section-header" data-fade="up">
+        <span class="section-num">03</span>
+        <h2 id="projects-title" class="section-title">Projets</h2>
+        <div class="section-line"></div>
+      </div>
+      <p class="marquee-hint">Survoler pour mettre en pause</p>
+      <div class="projects-scroll-wrapper">
+        <div class="projects-track" id="projectsTrack">
+
+          <article class="proj-card">
+            <div class="proj-emoji" aria-hidden="true">🤖</div>
+            <h3 class="proj-title">AI Taskforce</h3>
+            <p class="proj-desc">Plateforme d'orchestration multi-agents LLM avec architecture superviseur. Interface visuelle no-code pour construire des pipelines IA complexes avec MCP.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">LangGraph</span>
+              <span class="proj-tag">FastAPI</span>
+              <span class="proj-tag">React</span>
+              <span class="proj-tag">ReactFlow</span>
+              <span class="proj-tag">MCP</span>
+            </div>
+            <div class="proj-links">
+              <!-- TODO: remplacer par l'URL du repo dédié si disponible -->
+              <a class="proj-link" href="https://github.com/D4NIL122IQ/AI-Taskforce" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" focusable="false"><use href="#i-github"/></svg>GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="proj-emoji" aria-hidden="true">🗣️</div>
+            <h3 class="proj-title">Ortholyse</h3>
+            <p class="proj-desc">Outil NLP dédié aux orthophonistes pour analyser et corriger des troubles du langage. Interface desktop avec analyse sémantique et phonétique avancée.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">NLP</span>
+              <span class="proj-tag">PySide6</span>
+              <span class="proj-tag">spaCy</span>
+            </div>
+            <div class="proj-links">
+              <!-- TODO: remplacer par l'URL du repo dédié si disponible -->
+              <a class="proj-link" href="https://github.com/D4NIL122IQ/PROJET-OrthoLyse" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" focusable="false"><use href="#i-github"/></svg>GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="proj-emoji" aria-hidden="true">🪙</div>
+            <h3 class="proj-title">Détection de Pièces</h3>
+            <p class="proj-desc">Pipeline de détection et reconnaissance de pièces Euro via computer vision classique — sans ML/DL. Hough Circle Transform, analyse HSV et seuillage Otsu.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">OpenCV</span>
+              <span class="proj-tag">Hough</span>
+              <span class="proj-tag">HSV</span>
+              <span class="proj-tag">Otsu</span>
+            </div>
+            <div class="proj-links">
+              <!-- TODO: remplacer par l'URL du repo dédié si disponible -->
+              <a class="proj-link" href="https://github.com/D4NIL122IQ/detection-pieces" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" focusable="false"><use href="#i-github"/></svg>GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="proj-emoji" aria-hidden="true">⚡</div>
+            <h3 class="proj-title">Réseau Électrique</h3>
+            <p class="proj-desc">Simulation et optimisation d'un réseau de distribution électrique. Algorithme de recuit simulé pour minimiser l'inefficacité via équilibrage de charge.</p>
+            <div class="proj-tags">
+              <span class="proj-tag">Java</span>
+              <span class="proj-tag">JavaFX</span>
+              <span class="proj-tag">Recuit simulé</span>
+              <span class="proj-tag">OOP</span>
+              <span class="proj-tag">Graphes</span>
+            </div>
+            <div class="proj-links">
+              <a class="proj-link" href="https://github.com/D4NIL122IQ/Reseau-Distribution-Electrique" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" focusable="false"><use href="#i-github"/></svg>GitHub
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT ──────────────────────────────── -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="section-header" data-fade="up">
+        <span class="section-num">04</span>
+        <h2 id="contact-title" class="section-title">Contact</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-inner" data-fade="up">
+        <div class="contact-col contact-text">
+          <h3>Travaillons<br>ensemble 🤝</h3>
+          <p>Projet IA, stage, alternance ou juste un échange tech — je suis ouvert. Réponds généralement sous 24h.</p>
+        </div>
+        <div class="contact-col contact-socials">
+          <a class="social-link" href="https://github.com/D4NIL122IQ" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon" aria-hidden="true">🐙</span>
+            <span class="social-label">GitHub · D4NIL122IQ</span>
+            <span class="social-arrow" aria-hidden="true">→</span>
+          </a>
+          <!-- TODO: remplacer par l'URL réelle du profil LinkedIn -->
+          <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon" aria-hidden="true">💼</span>
+            <span class="social-label">LinkedIn</span>
+            <span class="social-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="social-link" href="mailto:danilguidjou7@gmail.com">
+            <span class="social-icon" aria-hidden="true">✉️</span>
+            <span class="social-label">danilguidjou7@gmail.com</span>
+            <span class="social-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ─────────────────────────────────── -->
+  <footer>
+    <a class="footer-logo" href="#hero">Dan</a>
+    <div class="footer-copy">© 2025 · Paris, France · Code + 🏋️ + IA</div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
